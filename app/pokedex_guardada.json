@@ -1,0 +1,20 @@
+[
+    {
+        "id": 389,
+        "nombre": "torterra",
+        "tipos": [
+            "grass",
+            "ground"
+        ],
+        "altura_m": 2.2,
+        "peso_kg": 310.0,
+        "estadisticas": {
+            "hp": 95,
+            "attack": 109,
+            "defense": 105,
+            "special-attack": 75,
+            "special-defense": 85,
+            "speed": 56
+        }
+    }
+]
